@@ -66,5 +66,11 @@ nav:
           - Regras de Conciliação: financeiro/conciliacao-bancaria/regras-conciliacao.md
   - Estoque:
       - Inventário de Estoque: estoque/inventario/inventario.md
+  - Nota Fiscal:
+      - NF-e:
+          - Como atualizar o monitor: nota-fiscal/nfe/atualizar-acbr-monitor.md
+          - Configurações do monitor:
+              - nota-fiscal/nfe/configuracoes-monitor/index.md
+              - DANFE da Reforma Tributária (RTC): nota-fiscal/nfe/configuracoes-monitor/danfe-rtc.md
   - Compras:
       - Ordem de Compra: compras/ordem-de-compra.md
