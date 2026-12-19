@@ -74,3 +74,4 @@ nav:
               - DANFE da Reforma Tributária (RTC): nota-fiscal/nfe/configuracoes-monitor/danfe-rtc.md
   - Compras:
       - Ordem de Compra: compras/ordem-de-compra.md
+      - Conversão de Unidades na NF de Fornecedor: compras/conversao-unidades/conversao-unidades.md
